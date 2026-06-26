@@ -1,0 +1,12 @@
+# Virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite database
+appointments.db
+
+# macOS
+.DS_Store
